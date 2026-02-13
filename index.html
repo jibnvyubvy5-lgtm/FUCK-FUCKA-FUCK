@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Roast Machine</title>
+<style>
+body{
+margin:0;
+background:black;
+color:#00ffea;
+font-family:consolas;
+text-align:center;
+overflow:hidden;
+}
+
+#box{
+margin-top:20%;
+font-size:35px;
+padding:20px;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(.8)}
+to{opacity:1;transform:scale(1)}
+}
+
+.final{
+color:#ff4d6d;
+font-size:50px;
+text-shadow:0 0 25px red;
+}
+</style>
+</head>
+<body>
+
+<div id="box">Initializing Roast Engine...</div>
+
+<script>
+
+let lines=[
+
+"Scanning targets...",
+"Target found: SUMIT 😎",
+"Target found: ANAND 😏",
+
+"Analyzing personalities...",
+"Warning ⚠️ chaos level detected",
+
+"Checking intelligence database...",
+"WORLD'S BGGEST MADHARCHOD LOGO SE MILWATE HAI AAPKO",
+
+"Detecting talent...",
+"Loading... still loading... still loading...",
+
+"System note:",
+"These two together = MAKE BIGGEST GANDU 😂",
+
+"Sumit status:",
+"MAI MADHARCHOD HU ",
+
+"Anand status:",
+"MAI ISSE BDDA WALA MADHARCHOD HU 🥇",
+
+"Friendship analysis:",
+"Both are certified trouble makers 😈",
+
+"Conclusion:",
+"Society safe until they arrive 🚨",
+
+"...",
+
+"...",
+
+"Wait…",
+"Still watching? 😏",
+
+"Bro seriously…",
+"ABBE DHYAN SE KYA DEKH RAHA HAI GAND DEGA KYA😆",
+
+"ROAST COMPLETED ✅"
+
+];
+
+let i=0;
+function show(){
+document.getElementById("box").innerHTML=lines[i];
+i++;
+if(i<lines.length){
+setTimeout(show,1800);
+}else{
+document.getElementById("box").className="final";
+document.getElementById("box").innerHTML="MISSION SUCCESS 😂🔥";
+}
+}
+
+setTimeout(show,1500);
+
+</script>
+
+</body>
+</html>
